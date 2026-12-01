@@ -1,6 +1,96 @@
 [
   {
     "submissiontype": {
+      "filingsCount": 0,
+      "flag_public": "N",
+      "short": "PUB NOTICE",
+      "description": "PUBLIC NOTICE",
+      "id": 88,
+      "type": "PN"
+    },
+    "is_staff_upload": 0,
+    "documents": [
+      {
+        "filename": "DA-26-1278A1.pdf",
+        "src": "https://docs.fcc.gov/public/attachments/DA-26-1278A1.pdf",
+        "description": ""
+      }
+    ],
+    "delegated_authority_number": "DA-26-1278",
+    "id_submission": "11300323925288",
+    "bureaus": [
+      {
+        "code": "PSHSB",
+        "name": "Public Safety & Homeland Security Bureau",
+        "edocs_bureau_code": "PSHSB"
+      }
+    ],
+    "lawfirms": [
+      {
+        "name": "FCC"
+      }
+    ],
+    "bureau_id": "",
+    "date_comment_period": "2026-12-10T17:00:00.000Z",
+    "file_number": "",
+    "admincomment": "",
+    "report_number": "",
+    "date_disseminated": "2026-11-30T17:00:00.000Z",
+    "id_edocs": 427591,
+    "proceedings": [
+      {
+        "name": "21-479",
+        "bureau_code": "PSHSB",
+        "description": "Facilitating Implementation of Next Generation 911 Services (NG911)",
+        "bureau_name": "Public Safety & Homeland Security Bureau"
+      },
+      {
+        "name": "25-143",
+        "bureau_code": "PSHSB",
+        "description": "Next Generation 911 (NG911) Valid Requests",
+        "bureau_name": "Public Safety & Homeland Security Bureau"
+      }
+    ],
+    "date_received": "2026-11-30T17:00:00.000Z",
+    "reg_flex_analysis": "N",
+    "date_last_modified": "2026-11-30T22:25:21.000Z",
+    "small_business_impact": "N",
+    "viewingstatus": {
+      "description": "Unrestricted",
+      "id": 10
+    },
+    "fcc_record": "",
+    "date_reply_comment": "2026-12-15T17:00:00.000Z",
+    "express_comment": 0,
+    "is_action": 1,
+    "exparte_or_late_filed": "N",
+    "filers": [
+      {
+        "name": "Public Safety & Homeland Security Bureau"
+      }
+    ],
+    "date_submission": "2026-11-30T17:00:00.000Z",
+    "filingstatus": {
+      "description": "DISSEMINATED",
+      "id": 30
+    },
+    "trackChanges": [
+      {
+        "changes": {},
+        "user": "edocs.interface",
+        "updated": "2026-11-30T17:30:50.775Z"
+      }
+    ],
+    "entity": "Filer",
+    "authors": [
+      {
+        "name": "Public Safety & Homeland Security Bureau"
+      }
+    ],
+    "_index": "filings.actions.2026"
+  },
+  {
+    "submissiontype": {
       "description": "REQUEST",
       "short": "REQUEST",
       "id": 95,
